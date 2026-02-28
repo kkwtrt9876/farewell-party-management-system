@@ -1,0 +1,16 @@
+{
+  "name": "farewell-party-management-system",
+  "version": "1.0.0",
+  "description": "A comprehensive platform for organizing farewell events.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "mysql": "^2.18.1"
+  }
+}
